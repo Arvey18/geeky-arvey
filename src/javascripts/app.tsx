@@ -1,15 +1,11 @@
 import React from 'react';
-import {Router} from 'react-router-dom';
-import {createBrowserHistory} from 'history';
+import {BrowserRouter} from 'react-router-dom';
 
 // styles
 import '../stylesheets/app.scss';
 
 // component
 import Route from './settings/route';
-
-// variables
-const history = createBrowserHistory();
 
 const App: React.FC = () => {
 	// use effects
@@ -19,9 +15,9 @@ const App: React.FC = () => {
 
 	return (
 		<div id='GArveyApp'>
-			<Router history={history}>
+			<BrowserRouter>
 				<Route />
-			</Router>
+			</BrowserRouter>
 		</div>
 	);
 };
